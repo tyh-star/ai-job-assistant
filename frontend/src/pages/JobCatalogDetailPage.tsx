@@ -285,12 +285,12 @@ export function JobCatalogDetailPage() {
     }
     return (
       <div className="flex flex-col gap-2">
-        <a className="text-sm text-brand underline" href={`/tailor?jobId=${job.personalJobId}`}>
+        <Link className="text-sm text-brand underline" to={`/tailor?jobId=${job.personalJobId}`}>
           {t('jobCatalog.analyzeMatch')}
-        </a>
-        <a className="text-sm text-brand underline" href={`/tailor?jobId=${job.personalJobId}`}>
+        </Link>
+        <Link className="text-sm text-brand underline" to={`/tailor?jobId=${job.personalJobId}`}>
           {t('jobCatalog.generateSuggestions')}
-        </a>
+        </Link>
       </div>
     )
   }

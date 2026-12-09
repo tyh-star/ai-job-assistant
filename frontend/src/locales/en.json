@@ -899,7 +899,8 @@
     "jobSearchPageConflict": "This search page is out of date. Stay on the current page or search again.",
     "jobSearchImportSelectionInvalid": "Select between 1 and 20 jobs to import.",
     "weakPassword": "This password does not meet the requirements shown.",
-    "network": "Network error. Check your connection."
+    "network": "Network error. Check your connection.",
+    "notInDemo": "This feature is not available in the demo."
   },
   "resumeBuilder": {
     "saveConflict": "This draft changed elsewhere since it was last loaded. Reload before saving.",
@@ -1107,5 +1108,11 @@
       "copy": "Copy",
       "refresh": "Refresh"
     }
+  },
+  "demo": {
+    "notice": "Demo: this copy runs entirely in your browser with sample data. AI results are pre-written examples, not live AI calls, and downloads are a fixed sample file.",
+    "signIn": "Sign in with {{email}} / {{password}}",
+    "source": "Source on GitHub",
+    "reset": "Reset demo data"
   }
 }

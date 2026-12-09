@@ -242,7 +242,8 @@ export function AppLayout() {
 
   function handleLogout() {
     logout()
-    window.location.assign('/')
+    // BASE_URL keeps a sub-path deployment (the static demo) on its own site.
+    window.location.assign(import.meta.env.BASE_URL)
   }
 
   const home: NavItem = { to: '/', key: 'nav.home', Icon: HomeIcon, end: true }
