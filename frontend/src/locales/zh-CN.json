@@ -897,7 +897,8 @@
     "jobSearchPageConflict": "搜索页状态已变化，请停留在当前页或重新搜索。",
     "jobSearchImportSelectionInvalid": "请选择 1 到 20 个职位导入。",
     "weakPassword": "密码不符合强度要求。",
-    "network": "网络异常，请检查连接。"
+    "network": "网络异常，请检查连接。",
+    "notInDemo": "演示版暂不支持这个功能。"
   },
   "resumeBuilder": {
     "saveConflict": "该草稿已在别处更新。请先重新加载，再继续保存。",
@@ -1105,5 +1106,11 @@
       "copy": "复制",
       "refresh": "刷新"
     }
+  },
+  "demo": {
+    "notice": "演示版：完全在你的浏览器里运行，使用示例数据。AI 结果是预先写好的示例，不会真实调用 AI；下载的是固定的示例文件。",
+    "signIn": "演示账号：{{email}} / {{password}}",
+    "source": "GitHub 源码",
+    "reset": "重置演示数据"
   }
 }

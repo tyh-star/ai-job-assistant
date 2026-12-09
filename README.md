@@ -4,6 +4,17 @@ A full-stack job-search assistant that analyzes resumes, matches them against re
 
 **Stack:** Java 21 · Spring Boot 3.5 · Spring Security + JWT · MyBatis · MySQL · OpenAI API · React 19 · TypeScript · Vite · Tailwind CSS · Docker · AWS EC2
 
+## Live demo
+
+**[tyh-star.github.io/ai-job-assistant](https://tyh-star.github.io/ai-job-assistant/)** — sign in with `demo@aijob.example` / `demo-pass-2026`.
+
+The demo is the real React app built with `VITE_DEMO=true`: every API call is answered in the browser from sample data (`frontend/src/demo/`), so it needs no backend and no OpenAI key. The candidate and employers are fictional, AI results are pre-written examples that follow the same no-invented-facts rule as the real engine, and downloads are a fixed sample file. Production builds do not include any of the demo code.
+
+```bash
+cd frontend
+VITE_DEMO=true npm run build   # output in dist/, served under /ai-job-assistant/
+```
+
 ## Features
 
 - **Resume parsing** – Extracts structured content from PDF and DOCX resumes (Apache PDFBox, Apache POI), including nested tables and complex layouts.

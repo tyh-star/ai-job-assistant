@@ -16,6 +16,13 @@ export const api = axios.create({
   baseURL: API_BASE_URL,
 })
 
+// Static demo build only: answer every request in the browser instead of the network.
+// The condition is a build-time constant, so production bundles drop this branch and
+// never include the demo module.
+if (import.meta.env.VITE_DEMO === 'true') {
+  api.defaults.adapter = async (config) => (await import('../demo/demoAdapter')).demoAdapter(config)
+}
+
 api.interceptors.request.use((config: InternalAxiosRequestConfig) => {
   if (config.url && !/^https?:\/\//i.test(config.url)) {
     config.url = stripApiV1Prefix(config.url)
@@ -263,6 +270,9 @@ export function apiErrorKey(error: unknown): string {
   }
   if (status === 504) {
     return 'errors.jobSearchTimeout'
+  }
+  if (status === 501) {
+    return 'errors.notInDemo'
   }
   if (status === 502) {
     const lower = message.toLowerCase()
